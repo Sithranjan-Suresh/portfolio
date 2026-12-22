@@ -367,7 +367,7 @@ function Home() {
           </SectionHead>
           <ol className="cs-ledger">
             <li>
-              <span className="cs-ledger-num">~1,100 variants</span>
+              <span className="cs-ledger-num">5.9% → 14.0%</span>
               <p>{profile.highlights[0]}</p>
               <Link className="cs-textlink" to="/projects/ascend">
                 ASCEND case study
