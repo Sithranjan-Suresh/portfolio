@@ -260,7 +260,7 @@ function Home() {
         <div className="dn-rail" aria-hidden="true" />
         <ul className="dn-tickets">
           <li>
-            <span className="dn-ticket-num">~1,100 variants</span>
+            <span className="dn-ticket-num">5.9% → 14.0%</span>
             <p>{profile.highlights[0]}</p>
             <Link to={`${BASE}/projects/ascend`}>ASCEND case study</Link>
           </li>
