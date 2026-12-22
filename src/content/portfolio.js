@@ -100,7 +100,7 @@ export const projects = [
     card: { rank: 'K', suit: 'hearts' },
     tags: ['Python', 'LLMs', 'Backend and APIs', 'React'],
     stack: ['Python', 'FastAPI', 'React', 'PostgreSQL', 'SQLAlchemy', 'Alembic', 'ChromaDB', 'Groq', 'Docker', 'GitHub Actions', 'Render', 'Vercel'],
-    role: null,
+    role: 'Built with a teammate',
     summary:
       'Upload an insurance denial PDF and CLAIRO extracts the claim, scores its risk, and drafts an appeal letter grounded in payer policy. It is built like a production system: JWT auth, role-based access, a PostgreSQL job queue, 120 tests, and gated CI/CD deploys.',
     problem:
@@ -183,7 +183,7 @@ export const projects = [
     stack: ['Python', 'FastAPI', 'Pydantic', 'Groq (Llama 3.3 70B)', 'React', 'Vite', 'Recharts'],
     role: null,
     summary:
-      'A café owner enters what is in stock, and Palette invents a new drink with a full recipe. A deterministic search picks the flavor target first, the LLM must land inside it, and a Python verifier enforces the ingredient rules.',
+      'A café owner enters what is in stock, and Palette invents a new drink with a full recipe. A deterministic search picks the flavor target first, the LLM must land inside it, and a Python verifier checks the ingredient rules.',
     problem:
       'A café runs out of an ingredient and several menu drinks can no longer be made. The owner needs a new drink that uses what is in the building and fits the menu. Asking a chatbot gives a recipe with no reasoning behind it and no guarantee it respects what is out of stock.',
     built: [
@@ -197,10 +197,10 @@ export const projects = [
     outcomes: [
       '1st place at BeanHacks at UC Berkeley.',
       'Batch recipe generation cut from about 90 seconds to about 25 seconds by parallelizing the LLM calls.',
-      '100% compliance with out-of-stock and must-use ingredient rules, enforced by the verifier.',
+      'Every recipe is checked against out-of-stock and must-use rules by plain Python, not a second LLM call.',
     ],
     headline: { value: '90 s → 25 s', label: 'batch recipe generation after parallelizing the LLM calls' },
-    limitations: null,
+    limitations: 'If a recipe still breaks a rule after one retry, it is returned with a warning, not blocked.',
     links: { demo: 'https://palette-two-coral.vercel.app/', repo: 'https://github.com/Sithranjan-Suresh/palette' },
     image: paletteDashboard,
     imageAlt: 'Palette landing screen with the headline Stop Guessing. Start Computing.',
