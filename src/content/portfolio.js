@@ -29,7 +29,7 @@ export const profile = {
     'Designed and taught a 4-week ML curriculum that took 30+ students from no ML background to deploying a working classification model.',
     'Won awards at four hackathons, including 1st place at BeanHacks.',
   ],
-  now: 'CS Lead at biotechUTD. Currently going deep on agent architectures, LangGraph, and RAG systems.',
+  now: 'ACM Research Lead for Spring 2027 and CS Lead at biotechUTD. Currently going deep on agent architectures, LangGraph, and RAG systems.',
   email: 'contactsithranjansuresh@gmail.com',
   linkedin: 'https://www.linkedin.com/in/sithranjansuresh/',
   github: 'https://github.com/Sithranjan-Suresh',
@@ -201,7 +201,7 @@ export const projects = [
     ],
     headline: { value: '90 s → 25 s', label: 'batch recipe generation after parallelizing the LLM calls' },
     limitations: null,
-    links: { repo: 'https://github.com/Sithranjan-Suresh/palette' },
+    links: { demo: 'https://palette-two-coral.vercel.app/', repo: 'https://github.com/Sithranjan-Suresh/palette' },
     image: paletteDashboard,
     imageAlt: 'Palette landing screen with the headline Stop Guessing. Start Computing.',
     imageKind: 'screenshot',
@@ -239,7 +239,7 @@ export const projects = [
     ],
     headline: { value: '< 1 s', label: 'from tap to the first full sentence' },
     limitations: null,
-    links: { repo: 'https://github.com/Sithranjan-Suresh/voca' },
+    links: { demo: 'https://voca-opal.vercel.app/', repo: 'https://github.com/Sithranjan-Suresh/voca' },
     image: vocaSlide,
     imageAlt: 'Voca title slide explaining that millions of people live with aphasia',
     imageKind: 'slide',
@@ -314,7 +314,7 @@ export const projects = [
     headline: { value: '95 of 100', label: 'decisive World Cup matches won by the team with higher VAEP' },
     limitations:
       'Teams that rarely trailed have small losing-state samples, so their resilience scores are noisier. The app flags those teams.',
-    links: { repo: 'https://github.com/Sithranjan-Suresh/under-pressure' },
+    links: { demo: 'https://under-pressure-eight.vercel.app/', repo: 'https://github.com/Sithranjan-Suresh/under-pressure' },
     image: underPressureDashboard,
     imageAlt: 'Under Pressure dashboard for World Cup team performance',
     imageKind: 'screenshot',
@@ -395,6 +395,17 @@ export const projects = [
 ]
 
 export const experience = [
+  {
+    id: 'acm-research-lead',
+    title: 'Research Lead',
+    org: 'ACM Research, UT Dallas',
+    date: 'Nov 2026 to present',
+    summary:
+      'Selected through a multi-round process to lead an undergraduate AI research team in Spring 2027.',
+    points: [
+      'Guiding members from paper reading to a working system and a symposium presentation.',
+    ],
+  },
   {
     id: 'biotech-lead',
     title: 'CS Lead',
@@ -505,7 +516,7 @@ export const education = {
   school: 'The University of Texas at Dallas',
   degree: 'B.S. in Computer Science',
   date: 'Aug 2025 to present',
-  details: ['GPA 3.58', 'Academic Excellence Scholar'],
+  details: ['GPA 3.61', 'Academic Excellence Scholar'],
   coursework: [
     'Data Structures and Algorithms',
     'C/C++ Programming in UNIX',
@@ -575,7 +586,7 @@ export const about = {
 export const openQuestions = [
   'Toastmasters Secretary (Jul 2026) is on the old site only, not on LinkedIn or the resume.',
   'Team size and individual role are not stated for the hackathon projects.',
-  'Under Pressure and Recover have no dates. Palette, Voca, and Under Pressure have no live demo link. AthleteIQ has no repo link.',
+  'Under Pressure and Recover have no dates. AthleteIQ has no repo link.',
 ]
 
 export function getProject(slug) {

@@ -140,7 +140,7 @@ Pin whichever of your four hackathon repos has the cleanest README and commit hi
 
 > **University of Texas at Dallas**
 > B.S. Computer Science, expected December 2028
-> Academic Excellence Scholar, full-ride scholarship, GPA 3.58
+> Academic Excellence Scholar, GPA 3.61
 > Relevant coursework: Data Structures & Algorithms, Probability & Statistics
 
 ---
