@@ -202,7 +202,7 @@ Narrower measure than the rest of the page here on purpose, this is the one sect
 
 ```
 │ 09  EDUCATION
-│  UT Dallas · B.S. CS · Dec 2028 · GPA 3.58 · Academic Excellence Scholar
+│  UT Dallas · B.S. CS · May 2028 · GPA 3.61 · Academic Excellence Scholar
 ```
 One compact line, same mono/muted treatment as the proof strip. This section should visually whisper, it's a confirmation, not a moment.
 

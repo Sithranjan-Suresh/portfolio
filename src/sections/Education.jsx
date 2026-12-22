@@ -10,9 +10,9 @@ function Education() {
       >
         <span className="text-brass uppercase tracking-wide">Credential</span>
         <span>&middot;</span>
-        <span>UT Dallas, B.S. Computer Science, exp. Dec 2028</span>
+        <span>UT Dallas, B.S. Computer Science, exp. May 2028</span>
         <span>&middot;</span>
-        <span>Academic Excellence Scholar, full-ride, GPA 3.58</span>
+        <span>Academic Excellence Scholar, GPA 3.61</span>
         <span>&middot;</span>
         <span>Coursework: Data Structures &amp; Algorithms, Probability &amp; Statistics</span>
       </FadeIn>
