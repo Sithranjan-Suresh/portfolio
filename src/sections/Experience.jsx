@@ -17,7 +17,7 @@ const roles = [
   {
     org: 'Biotech Club, UTD',
     title: 'ML Workshop Instructor and Curriculum Designer',
-    date: 'Mar – May 2026 · Incoming CS Lead, Aug 2026',
+    date: 'Mar – May 2026 · Technical Lead since Dec 2026',
     metricCount: { value: 30, suffix: '+' },
     metricLabel: 'students, zero → deployed',
     subMetric: 'AthleteIQ capstone',

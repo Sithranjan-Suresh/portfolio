@@ -733,11 +733,13 @@ function Experience() {
                 <h3>{job.title}</h3>
                 <p className="cs-job-org">{job.org}</p>
                 <p>{job.summary}</p>
-                <ul className="cs-suitlist">
-                  {job.points.map((pt) => (
-                    <li key={pt}>{pt}</li>
-                  ))}
-                </ul>
+                {job.points.length > 0 && (
+                  <ul className="cs-suitlist">
+                    {job.points.map((pt) => (
+                      <li key={pt}>{pt}</li>
+                    ))}
+                  </ul>
+                )}
                 {job.projectSlug && (
                   <Link className="cs-textlink" to={`/projects/${job.projectSlug}`}>
                     Read the {getProject(job.projectSlug).title} case study

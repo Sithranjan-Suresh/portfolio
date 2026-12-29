@@ -2,7 +2,7 @@ const items = [
   { placement: '1st Place', rest: 'BeanHacks', rotate: '-rotate-2' },
   { placement: '2nd Place', rest: 'AQX Data Bowl ×2', rotate: 'rotate-1' },
   { placement: 'Award', rest: 'Ctrl+V Hackathon', rotate: '-rotate-1' },
-  { placement: null, rest: 'Incoming CS Lead, UTD Biotech Club', rotate: 'rotate-2' },
+  { placement: null, rest: 'Technical Lead, UTD Biotech Club', rotate: 'rotate-2' },
 ]
 
 function ProofStrip() {
