@@ -5,8 +5,8 @@ import './index.css'
 import Casino from './preview/casino/Casino.jsx'
 
 // The casino design is the main portfolio. The diner-menu version
-// is kept at /diner for reference and is not linked from the main site. The
-// first one-page site (App.jsx) had outdated copy, so /original goes home.
+// is kept at /diner for reference and is not linked from the main site.
+// /original was the first one-page site and now redirects home.
 const Diner = lazy(() => import('./preview/diner/Diner.jsx'))
 
 createRoot(document.getElementById('root')).render(

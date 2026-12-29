@@ -29,7 +29,7 @@ export const profile = {
     'Designed and taught a 4-week ML curriculum that took 30+ students from no ML background to deploying a working classification model.',
     'Won awards at four hackathons, including 1st place at BeanHacks.',
   ],
-  now: 'ACM Research Lead for Spring 2027 and Technical Lead of CS/Engineering at biotechUTD. Currently going deep on agent architectures, LangGraph, and RAG systems.',
+  now: 'ACM Research Lead for Spring 2027 and Technical Lead of CS/Engineering at biotechUTD. Currently learning agent architectures, LangGraph, and RAG systems.',
   email: 'contactsithranjansuresh@gmail.com',
   linkedin: 'https://www.linkedin.com/in/sithranjansuresh/',
   github: 'https://github.com/Sithranjan-Suresh',
@@ -102,9 +102,9 @@ export const projects = [
     stack: ['Python', 'FastAPI', 'React', 'PostgreSQL', 'SQLAlchemy', 'Alembic', 'ChromaDB', 'Groq', 'Docker', 'GitHub Actions', 'Render', 'Vercel'],
     role: 'Built with a teammate',
     summary:
-      'Upload an insurance denial PDF and CLAIRO extracts the claim, scores its risk, and drafts an appeal letter grounded in payer policy. It is built like a production system: JWT auth, role-based access, a PostgreSQL job queue, 120 tests, and gated CI/CD deploys.',
+      'Upload an insurance denial PDF and CLAIRO extracts the claim, scores its risk, and drafts an appeal letter grounded in payer policy. It has JWT auth, role-based access, a PostgreSQL job queue, and 120 tests that must pass before each deploy.',
     problem:
-      'An insurance denial arrives as a PDF. Someone has to read it, work out why the claim was denied, find the payer policy that applies, and write an appeal. LLMs can help with each step, but the calls are slow and the data is sensitive, so the system around the model matters as much as the model.',
+      'An insurance denial arrives as a PDF. Someone has to read it, work out why the claim was denied, find the payer policy that applies, and write an appeal. LLMs can help with each step, but the calls are slow and the data is sensitive.',
     built: [
       'A claim pipeline: denial PDF to text, structured extraction, denial classification, and a hybrid risk score that combines rules with an LLM review of the documentation.',
       'Appeal letters written with retrieval over 20+ real payer policy PDFs, so each letter cites the policy text it relies on.',
@@ -224,7 +224,7 @@ export const projects = [
     summary:
       'People with expressive aphasia know what they want to say but struggle to form sentences. In Voca they tap a few ideas, and it writes the full sentence and says it out loud.',
     problem:
-      'Expressive aphasia, often caused by a stroke or brain injury, leaves intent intact but makes producing sentences very hard. Most communication (AAC) apps still ask the user to assemble the sentence, which is the exact thing aphasia makes difficult.',
+      'Expressive aphasia, often caused by a stroke or brain injury, leaves intent intact but makes producing sentences very hard. Most communication (AAC) apps still ask the user to assemble the sentence, which is the part aphasia makes difficult.',
     built: [
       'A concept-tap interface: the user taps a few concepts, and gpt-oss-120b on Groq writes a complete sentence that is then spoken aloud. A backup model takes over if the first one fails.',
       'Each sentence streams over SSE from a FastAPI backend as soon as it is complete.',
@@ -571,9 +571,9 @@ export const spokenLanguages = ['English (native or bilingual)', 'Tamil (native 
 export const about = {
   paragraphs: [
     'I got into computers through security: red teaming, phishing simulators, and a Top 200 national finish in CyberPatriot. Breaking systems taught me how they work. The question that stayed with me was how to build software that reasons.',
-    'That is now my focus, on three fronts. I build AI products fast, mostly at hackathons. I do research: I built the variant-generation stage of ASCEND at ACM Research. And I teach: I designed and taught a 4-week ML curriculum that took 30+ students from no ML background to a deployed model.',
-    'I care about AI because its failures are quiet. A model can run without errors and still be wrong. Ice in His Veins corrects clutch stats that look strong only because the samples are small, and my ASCEND pipeline recovers valid code from malformed model output.',
-    'I document my work publicly. My GitHub has daily learning logs across generative AI, NLP, and deep learning next to the projects. Right now I am going deep on agent architectures, LangGraph, and RAG systems.',
+    'That is what I work on now. I build AI products, mostly at hackathons. At ACM Research I built the variant-generation stage of ASCEND, and at biotechUTD I designed and taught a 4-week ML curriculum that took 30+ students from no ML background to a deployed model.',
+    'A model can run without errors and still be wrong. Ice in His Veins corrects clutch stats that look strong only because the samples are small, and my ASCEND pipeline recovers valid code from malformed model output.',
+    'I document my work publicly. My GitHub has daily learning logs across generative AI, NLP, and deep learning next to the projects. Right now I am learning agent architectures, LangGraph, and RAG systems.',
   ],
   photos: [
     {
