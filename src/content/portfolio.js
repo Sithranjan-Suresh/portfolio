@@ -288,7 +288,7 @@ export const projects = [
     subtitle: 'World Cup analytics that break team performance down by scoreboard pressure',
     kind: 'Data analysis',
     org: 'AQX Data Bowl 1.0',
-    date: null,
+    date: 'Jun 2026',
     award: '2nd Place, AQX Data Bowl 1.0',
     course: 'dessert',
     card: { rank: '8', suit: 'diamonds' },
@@ -508,7 +508,7 @@ export const leadership = [
 export const awards = [
   { place: '1st Place', event: 'BeanHacks at UC Berkeley', project: 'Palette', slug: 'palette', date: 'Jun 2026' },
   { place: '2nd Place', event: 'AQX Data Bowl 2.0', project: 'Ice in His Veins', slug: 'ice-in-his-veins', date: 'Jul 2026' },
-  { place: '2nd Place', event: 'AQX Data Bowl 1.0', project: 'Under Pressure', slug: 'under-pressure', date: null },
+  { place: '2nd Place', event: 'AQX Data Bowl 1.0', project: 'Under Pressure', slug: 'under-pressure', date: 'Jun 2026' },
   { place: 'Mystery Award', event: 'Ctrl+V Hackathon', project: 'Voca', slug: 'voca', date: 'Jul 2026' },
 ]
 
@@ -586,7 +586,7 @@ export const about = {
 export const openQuestions = [
   'Toastmasters Secretary (Jul 2026) is on the old site only, not on LinkedIn or the resume.',
   'Team size and individual role are not stated for the hackathon projects.',
-  'Under Pressure and Recover have no dates. AthleteIQ has no repo link.',
+  'Recover has no date. AthleteIQ has no repo link.',
 ]
 
 export function getProject(slug) {
