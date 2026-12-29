@@ -198,9 +198,9 @@ export const projects = [
     outcomes: [
       '1st place at BeanHacks at UC Berkeley.',
       'Up to 4 LLM calls run at once, so a batch of drinks does not wait on them one by one.',
-      'Plain Python checks every recipe against the out-of-stock and must-use rules, with no second LLM call. 63 backend tests run in GitHub Actions.',
+      'Plain Python checks every recipe against the out-of-stock and must-use rules, with no second LLM call. 70 backend tests run in GitHub Actions.',
     ],
-    headline: { value: '63 tests', label: 'on the backend, run in GitHub Actions' },
+    headline: { value: '70 tests', label: 'on the backend, run in GitHub Actions' },
     limitations: 'If a recipe still breaks a rule after one retry, it is returned with a warning, not blocked.',
     links: { demo: 'https://palette-two-coral.vercel.app/', repo: 'https://github.com/Sithranjan-Suresh/palette' },
     image: paletteDashboard,
