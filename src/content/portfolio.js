@@ -26,7 +26,7 @@ export const profile = {
     'I build machine learning and software projects, from the data pipeline behind a fine-tuned code model to full-stack apps with tests, job queues, and CI.',
   highlights: [
     'Built the variant-generation stage of a research project that raised a fine-tuned code model from 5.9% to 14.0% pass@1 on Microsoft’s P3 benchmark.',
-    'Designed and taught a 4-week ML curriculum that took 30+ students from no ML background to deploying a working classification model.',
+    'Designed and taught a 4-week ML curriculum that took 30+ students from no ML background to a working classification model.',
     'Won awards at four hackathons, including 1st place at BeanHacks.',
   ],
   now: 'ACM Research Lead for Spring 2027 and Technical Lead of CS/Engineering at biotechUTD. Currently learning agent architectures, LangGraph, and RAG systems.',
@@ -339,17 +339,17 @@ export const projects = [
     problem:
       'I was teaching ML to students with no ML background. Slides alone would not get them to a working model, so the course needed one concrete app that every lesson built toward and that students could deploy themselves.',
     built: [
-      'An injury-risk classifier trained on real collegiate athletics data, reaching 92.5% accuracy and 100% recall, served by a FastAPI backend.',
+      'An injury-risk classifier trained on a public Kaggle dataset of 200 athletes and tuned for recall, served by a FastAPI backend.',
       'A frontend with a live SVG gauge that shows the predicted risk.',
       'A 4-week curriculum that covers the full applied ML pipeline: exploratory analysis, feature engineering with one-hot encoding and StandardScaler, hyperparameter tuning with a recall-optimized GridSearchCV, and deployment.',
       'All of the teaching material: 4 slide decks, code notebooks, and a teaching script.',
     ],
     contribution: 'I designed and built the app and created and taught the whole curriculum on my own.',
     outcomes: [
-      '30+ students went from no ML background to deploying a working classification model.',
-      'The deployed model reaches 92.5% accuracy and 100% recall.',
+      '30+ students went from no ML background to a working classification model.',
+      'On a 40-athlete test set, the model caught all 3 injured athletes, with 3 false alarms.',
     ],
-    headline: { value: '30+ students', label: 'went from no ML background to a deployed model' },
+    headline: { value: '30+ students', label: 'went from no ML background to a working model' },
     limitations: null,
     links: {},
     image: biotechClub,
@@ -454,9 +454,9 @@ export const experience = [
     summary:
       'Designed and taught a 4-week machine learning curriculum from scratch for students with no ML experience.',
     points: [
-      'Took 30+ undergraduates with no ML background to deploying a working classification model, an injury-risk classifier built on real collegiate athletics data.',
+      'Took 30+ undergraduates with no ML background to a working injury-risk classifier, built on a public dataset of 200 athletes.',
       'Taught the full applied ML pipeline in Python and scikit-learn: exploratory analysis, feature engineering, hyperparameter tuning with a recall-optimized GridSearchCV, and deployment.',
-      'Built and deployed AthleteIQ, a full-stack FastAPI app serving the injury-risk model (92.5% accuracy, 100% recall) with a live SVG gauge, so students had a real deployment target.',
+      'Built and deployed AthleteIQ, a full-stack FastAPI app serving the injury-risk model with a live SVG gauge, so students had a real deployment target.',
       'Created all instructional materials independently: 4 slide decks, code notebooks, and a teaching script.',
     ],
     projectSlug: 'athleteiq',
