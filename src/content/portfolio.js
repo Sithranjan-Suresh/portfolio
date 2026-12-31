@@ -412,12 +412,12 @@ export const experience = [
     title: 'Technical Lead of CS/Engineering',
     org: 'biotechUTD (UTD Biotech Club)',
     date: 'Dec 2026 to present',
-    summary: 'Became Technical Lead after seven months as CoLead of the CS/Engineering Committee.',
+    summary: 'Became Technical Lead after seven months as Co-Lead of the CS/Engineering Committee.',
     points: [],
   },
   {
     id: 'biotech-colead',
-    title: 'CS/Engineering CoLead',
+    title: 'CS/Engineering Co-Lead',
     org: 'biotechUTD (UTD Biotech Club)',
     date: 'May to Nov 2026',
     summary:
