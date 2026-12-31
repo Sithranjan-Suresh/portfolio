@@ -26,7 +26,7 @@ export const profile = {
     'I build machine learning and software projects, from the data pipeline behind a fine-tuned code model to full-stack apps with tests, job queues, and CI.',
   highlights: [
     'Built the variant-generation stage of a research project that raised a fine-tuned code model from 5.9% to 14.0% pass@1 on Microsoft’s P3 benchmark.',
-    'Designed and taught a 4-week ML curriculum that took 30+ students from no ML background to a working classification model.',
+    'Designed and taught a 4-week beginner ML curriculum that got 30+ students to a working classification model.',
     'Won awards at four hackathons, including 1st place at BeanHacks.',
   ],
   now: 'ACM Research Lead for Spring 2027 and Technical Lead of CS/Engineering at biotechUTD. Currently learning agent architectures, LangGraph, and RAG systems.',
@@ -337,7 +337,7 @@ export const projects = [
     summary:
       'A full-stack injury-risk classification app with a FastAPI backend and a live SVG gauge. I built it to give 30+ students a real deployment target in a 4-week ML course I designed and taught.',
     problem:
-      'I was teaching ML to students with no ML background. Slides alone would not get them to a working model, so the course needed one concrete app that every lesson built toward and that students could deploy themselves.',
+      'I was teaching ML to beginners. Slides alone would not get them to a working model, so the course needed one concrete app that every lesson built toward and that students could deploy themselves.',
     built: [
       'An injury-risk classifier trained on a public Kaggle dataset of 200 athletes and tuned for recall, served by a FastAPI backend.',
       'A frontend with a live SVG gauge that shows the predicted risk.',
@@ -346,10 +346,10 @@ export const projects = [
     ],
     contribution: 'I designed and built the app and created and taught the whole curriculum on my own.',
     outcomes: [
-      '30+ students went from no ML background to a working classification model.',
+      '30+ students finished with a working classification model.',
       'On a 40-athlete test set, the model caught all 3 injured athletes, with 3 false alarms.',
     ],
-    headline: { value: '30+ students', label: 'went from no ML background to a working model' },
+    headline: { value: '30+ students', label: 'finished with a working model' },
     limitations: null,
     links: {},
     image: biotechClub,
@@ -452,9 +452,9 @@ export const experience = [
     org: 'biotechUTD (UTD Biotech Club)',
     date: 'Mar to May 2026',
     summary:
-      'Designed and taught a 4-week machine learning curriculum from scratch for students with no ML experience.',
+      'Designed and taught a 4-week machine learning curriculum from scratch for beginners.',
     points: [
-      'Took 30+ undergraduates with no ML background to a working injury-risk classifier, built on a public dataset of 200 athletes.',
+      'Got 30+ undergraduates to a working injury-risk classifier, built on a public dataset of 200 athletes.',
       'Taught the full applied ML pipeline in Python and scikit-learn: exploratory analysis, feature engineering, hyperparameter tuning with a recall-optimized GridSearchCV, and deployment.',
       'Built and deployed AthleteIQ, a full-stack FastAPI app serving the injury-risk model with a live SVG gauge, so students had a real deployment target.',
       'Created all instructional materials independently: 4 slide decks, code notebooks, and a teaching script.',
@@ -571,7 +571,7 @@ export const spokenLanguages = ['English (native or bilingual)', 'Tamil (native 
 export const about = {
   paragraphs: [
     'I got into computers through security: red teaming, phishing simulators, and a Top 200 national finish in CyberPatriot. Breaking systems taught me how they work. The question that stayed with me was how to build software that reasons.',
-    'That is what I work on now. I build AI products, mostly at hackathons. At ACM Research I built the variant-generation stage of ASCEND, and at biotechUTD I designed and taught a 4-week ML curriculum that took 30+ students from no ML background to a deployed model.',
+    'That is what I work on now. I build AI products, mostly at hackathons. At ACM Research I built the variant-generation stage of ASCEND, and at biotechUTD I designed and taught a 4-week beginner ML curriculum that got 30+ students to a working model.',
     'A model can run without errors and still be wrong. Ice in His Veins corrects clutch stats that look strong only because the samples are small, and my ASCEND pipeline recovers valid code from malformed model output.',
     'I document my work publicly. My GitHub has daily learning logs across generative AI, NLP, and deep learning next to the projects. Right now I am learning agent architectures, LangGraph, and RAG systems.',
   ],
